@@ -3,7 +3,7 @@
   <img src="images/doubanjam-logo.png" alt="DoubanJam M5" height="88" valign="middle" />
 </p>
 
-[English](README.md) | [日本語](README_ja.md) | [中文](README_zh.md) | [Samples](Sample.md) | [Web Installer](https://micutil.github.io/DoubanJam-M5/)
+[English](README.md) | [日本語](README_ja.md) | [中文](README_zh.md) | [Samples](Sample.md) | [Web Keyboard Guide](WEBKBD_GUIDE.md) | [Web Installer](https://micutil.github.io/DoubanJam-M5/)
 
 **DoubanJam M5** (`豆瓣酱 M5`) is a Chinese (Simplified & Traditional, 21,336 glyphs) Pinyin-capable IchigoJam BASIC compatible environment for M5Stack / ESP32 devices, built on the `IJM5Stack` LCD, touch, CardKB, and MicJack platform.
 
