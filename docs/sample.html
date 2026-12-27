@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoubanJam M5 — Samples</title>
+  <link rel="icon" type="image/png" href="./images/doubanjam-icon.png" />
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --accent:#ea580c; --text:#f8fafc; --muted:#94a3b8; --border:#334155; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:24px 16px 48px; }
+    .container { max-width:860px; margin:0 auto; }
+    header { text-align:center; margin-bottom:28px; }
+    .brand { display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; margin-bottom:10px; }
+    .links { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:8px; font-size:0.9rem; }
+    .links a { color:#fb923c; text-decoration:none; }
+    .links a:hover { text-decoration:underline; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; margin-bottom:18px; }
+    h2 { font-size:1.15rem; margin-bottom:12px; color:#fed7aa; }
+    table { width:100%; border-collapse:collapse; font-size:0.92rem; }
+    th, td { border-bottom:1px solid var(--border); padding:10px 8px; text-align:left; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    pre { background:#0b1120; border:1px solid var(--border); border-radius:10px; padding:12px 14px; overflow-x:auto; font-size:0.86rem; color:#e2e8f0; margin-top:8px; }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; color:#fdba74; }
+    a.file { color:#fb923c; font-weight:600; text-decoration:none; }
+    a.file:hover { text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="./images/doubanjam-icon.png" alt="DoubanJam M5 Icon" style="height:64px; width:auto;" />
+        <img src="./images/doubanjam-logo.png" alt="DoubanJam M5" style="height:64px; width:auto; max-width:100%;" />
+      </div>
+      <p style="font-weight:700; margin-bottom:4px;">Sample Programs</p>
+      <p style="color:var(--muted); font-size:0.92rem;">DoubanJam M5（豆瓣酱 M5）用の中国語サンプルプログラム集</p>
+      <div class="links">
+        <a href="./index.html">Web Installer</a> ·
+        <a href="https://github.com/micutil/DoubanJam-M5">GitHub</a> ·
+        <a href="https://github.com/micutil/DoubanJam-M5/blob/main/README_ja.md">日本語 README</a> ·
+        <a href="https://github.com/micutil/DoubanJam-M5/blob/main/README_zh.md">中文 README</a>
+      </div>
+    </header>
+
+    <div class="card" style="text-align:center;">
+      <img src="./images/doubanjam-samples.png" alt="DoubanJam M5 Sample Screen Preview" style="width:100%; max-width:780px; border-radius:10px;" />
+    </div>
+
+    <div class="card">
+      <h2>1. サンプル一覧</h2>
+      <table>
+        <thead>
+          <tr><th>ファイル</th><th>内容</th><th>kidspod.club</th><th>操作方法</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a class="file" href="https://github.com/micutil/DoubanJam-M5/blob/main/samples/cn_hello.bas">cn_hello.bas</a></td>
+            <td>中国語（簡体字）表示デモ（你好・中文・北京・上海・东京）</td>
+            <td><code>2265</code></td>
+            <td><code>RUN</code> で文字表示を確認</td>
+          </tr>
+          <tr>
+            <td><a class="file" href="https://github.com/micutil/DoubanJam-M5/blob/main/samples/cn_quiz.bas">cn_quiz.bas</a></td>
+            <td>中国語 4択クイズ</td>
+            <td><code>2266</code></td>
+            <td><code>1</code>〜<code>3</code> キーで回答</td>
+          </tr>
+          <tr>
+            <td><a class="file" href="https://github.com/micutil/DoubanJam-M5/blob/main/samples/cn_phrase.bas">cn_phrase.bas</a></td>
+            <td>中国語フレーズ帳（挨拶・食事・買い物）＆おみくじ（运势）</td>
+            <td><code>2267</code></td>
+            <td><code>1</code>〜<code>4</code> で選択、<code>0</code> で終了</td>
+          </tr>
+          <tr>
+            <td><a class="file" href="https://github.com/micutil/DoubanJam-M5/blob/main/samples/cn_memo.bas">cn_memo.bas</a></td>
+            <td><code>RUN</code> 中に <code>Tab</code> でピンイン/英字を切り替えて入力できるミニメモ帳</td>
+            <td><code>2268</code></td>
+            <td><code>Tab</code> で 拼/OFF 切替、<code>ESC</code> で終了</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>2. <code>kidspod.club</code> からダウンロード（<code>MJ GKP</code>）</h2>
+      <p style="color:var(--muted); font-size:0.9rem;">Wi-Fi 接続後、kidspod.club の番号を指定してすぐ実行できます。</p>
+      <pre>?"MJ APC"
+?"MJ GKP 2267"
+SAVE 1
+RUN</pre>
+    </div>
+
+    <div class="card">
+      <h2>3. 実機へのダウンロード＆実行（<code>MJ GETS</code>）</h2>
+      <p style="color:var(--muted); font-size:0.9rem;">Wi-Fi 接続後、GitHub から直接読み込んで実行できます。</p>
+      <pre>?"MJ APC"
+?"MJ GETS https://raw.githubusercontent.com/micutil/DoubanJam-M5/main/samples/cn_phrase.bas"
+SAVE 0
+RUN</pre>
+    </div>
+
+    <div class="card">
+      <h2>4. microSD カードから読み込む（<code>MJ SDLOAD</code>）</h2>
+      <pre>?"MJ SDLOAD cn_phrase.bas"
+RUN</pre>
+    </div>
+  </div>
+</body>
+</html>
