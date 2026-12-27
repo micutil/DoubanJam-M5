@@ -3,7 +3,7 @@
   <img src="images/doubanjam-logo.png" alt="DoubanJam M5" height="88" valign="middle" />
 </p>
 
-[English](README.md) | [日本語](README_ja.md) | [中文](README_zh.md) | [サンプル](Sample.md) | [Webキーボードガイド](WEBKBD_GUIDE.md) | [Web インストーラー](https://micutil.github.io/DoubanJam-M5/)
+[English](README.md) | [日本語](README_ja.md) | [中文](README_zh.md) | [サンプル](Sample.md) | [Webキーボードガイド](WEBKBD_GUIDE_ja.md) | [Web インストーラー](https://micutil.github.io/DoubanJam-M5/)
 
 **DoubanJam M5（豆瓣酱 M5）** は、`IJM5Stack`（LCD・タッチ・CardKB・MicJack プラットフォーム）をベースに構築された、M5Stack / ESP32 向けの**中国語（簡体字・繁体字 21,336 文字）＆ ピンイン IME 対応** IchigoJam BASIC 互換環境です。
 
