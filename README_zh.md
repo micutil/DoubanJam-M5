@@ -50,3 +50,10 @@ arduino-cli compile \
 ```bash
 python3 docs/build_firmware.py m5stack_core2_4k m5stack_cores3_4k m5stack_core_4k m5cardputer_4k m5stickc_plus2_4k generic_esp32_4k_ili9341
 ```
+
+---
+
+## ⚠️ 免责声明 (Disclaimer)
+本软件（固件、Web 安装器、预编译二进制文件）、示例程序及文档均按**“现状”（AS-IS）**提供，不对其完整性、安全性或特定用途适用性作任何保证。因使用本项目而产生的任何设备损坏、数据丢失、通信故障或其他任何损害，作者及相关人员均不承担任何责任。请在**自行承担风险**的前提下使用。（※ESP32 / ESP32-S3 的 GPIO 仅支持 **3.3V**，不耐受 5V 输入）
+
+- **关于生成式 AI 的使用**：本项目的源代码、文档及图像等在开发和制作过程中使用了生成式 AI。请自行确认内容并自负风险使用。
